@@ -1,8 +1,18 @@
+.idea/
+*.iml
+
 ### IntelliJ IDEA ###
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
 .kotlin
+
+# Build tools
+target/
+build/
+
+# Compiled files
+*.class
 
 ### Eclipse ###
 .apt_generated
